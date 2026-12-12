@@ -1,3 +1,5 @@
+> **Recovered project:** This repository was recovered from my previously banned GitHub account [@ShubhamKumarSahu-svg](https://github.com/ShubhamKumarSahu-svg) and is now maintained by [@ershubhamkrsahu](https://github.com/ershubhamkrsahu).
+
 # Frontend Mentor Challenges - Solutions
 
 Welcome to my Frontend Mentor solutions repository! 🚀 This repository contains my implementations of various challenges from [Frontend Mentor](https://www.frontendmentor.io/).
