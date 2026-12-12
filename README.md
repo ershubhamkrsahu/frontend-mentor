@@ -9,8 +9,8 @@ Frontend Mentor provides real-world projects to help developers improve their fr
 Each project includes a live demo link so you can view the solution in action.
 
 ## Challenges Completed
-- [Recipe Page](https://github.com/mbahomaid/frontend-mentor/tree/main/css/1-recipe-page)
-- [Social Links Profile](https://github.com/mbahomaid/frontend-mentor/tree/main/css/2-social-links-profile)
+- [Recipe Page](https://github.com/ershubhamkrsahu/frontend-mentor/tree/main/css/1-recipe-page)
+- [Social Links Profile](https://github.com/ershubhamkrsahu/frontend-mentor/tree/main/css/2-social-links-profile)
 - [Challenge Name 3](#)
 
 _(More solutions coming soon!)_
@@ -23,7 +23,7 @@ _(More solutions coming soon!)_
 ## How to Use
 1. Clone this repository:
    ```sh
-   git clone https://github.com/mbahomaid/frontend-mentor.git
+   git clone https://github.com/ershubhamkrsahu/frontend-mentor.git
    ```
 2. Navigate to a specific challenge folder.
 
